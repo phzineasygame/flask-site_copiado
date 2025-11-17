@@ -10,3 +10,6 @@ def index():
 def sobre():
     return render_template("sobre.html")
 
+@app.route("/projeto")
+def projeto():
+    return render_template("projeto.html")
