@@ -18,3 +18,7 @@ def projeto():
 def materiais():
     return render_template("materiais.html")
 
+@app.route("/depoimentos")
+def depoimentos():
+    return render_template("depoimentos.html")
+
