@@ -22,3 +22,11 @@ def materiais():
 def depoimentos():
     return render_template("depoimentos.html")
 
+@app.route("/extras")
+def extras():
+    return render_template("extras.html")
+
+if __name__ == "__main__":
+    app.run(debug=True)
+
+
