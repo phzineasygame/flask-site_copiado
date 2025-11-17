@@ -13,3 +13,8 @@ def sobre():
 @app.route("/projeto")
 def projeto():
     return render_template("projeto.html")
+
+@app.route("/materiais")
+def materiais():
+    return render_template("materiais.html")
+
