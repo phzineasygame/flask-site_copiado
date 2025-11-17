@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}Depoimentos{% endblock %}
+
+{% block content %}
+
+<h2 class="bloco-titulo">Depoimentos</h2>
+
+<div class="caixinha linha">
+
+  <div class="texto">
+    <p>"Foi incrível trabalhar em equipe..." – Rafael</p>
+    <p>"Aprendi muito sobre programação..." – Alice</p>
+  </div>
+
+  <div class="fotos-depoimento">
+
+    <div class="imagem-depoimento-container">
+      <img src="{{ url_for('static', filename='fotos/img1.webp') }}" class="imagem-depoimento">
+      <div class="nome-imagem">Alice</div>
+    </div>
+
+    <div class="imagem-depoimento-container">
+      <img src="{{ url_for('static', filename='fotos/img2.webp') }}" class="imagem-depoimento">
+      <div class="nome-imagem">Rafael</div>
+    </div>
+
+    <div class="imagem-depoimento-container">
+      <img src="{{ url_for('static', filename='fotos/img3.webp') }}" class="imagem-depoimento">
+      <div class="nome-imagem">Tom</div>
+    </div>
+
+    <div class="imagem-depoimento-container">
+      <img src="{{ url_for('static', filename='fotos/img4.webp') }}" class="imagem-depoimento">
+      <div class="nome-imagem">João Pedro</div>
+    </div>
+
+  </div>
+
+</div>
+
+{% endblock %}
